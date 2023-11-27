@@ -1,5 +1,3 @@
-# CaseSwift Dev Setup
-
 ## AWS Console Login
 URL: https://719017127741.signin.aws.amazon.com/console \
 Account ID: 719017127741\
